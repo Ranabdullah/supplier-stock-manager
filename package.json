@@ -22,7 +22,7 @@
     "jspdf-autotable": "^5.0.9",
     "miniflare": "^5.20261113.0-beta",
     "pdfjs-dist": "^6.5.438",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "tesseract.js": "^7.0.0",
     "wrangler": "^4.162.0",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
