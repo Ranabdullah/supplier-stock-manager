@@ -20,7 +20,7 @@
     "esbuild": "^0.28.2",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.9",
-    "miniflare": "^5.20261113.0-beta",
+    "miniflare": "^5.20261207.1",
     "pdfjs-dist": "^6.5.438",
     "playwright": "^1.65.1",
     "tesseract.js": "^7.0.0",
